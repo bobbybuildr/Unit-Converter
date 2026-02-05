@@ -24,7 +24,9 @@ const convertBtn = document.getElementById("convert-btn")
 
 convertBtn.addEventListener("click", () => {
   const numberToConvert = document.getElementById("input-value").value
-  renderConversions(numberToConvert)
+  if (numberToConvert) {
+    renderConversions(numberToConvert)
+  }
 })
 
 function renderConversions(num) {
